@@ -1,7 +1,7 @@
 # Resources
 
 ## Present the Sessions
-Each session page doubles as its slides – present it on a projector or shared screen:
+Each session page doubles as its slides – present it on a projector or shared screen with Docsify-This:
 * [Session 1 · Why Publish Openly?](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/demo-docsify-open-course-starter-kit-workshop/main/docs&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&close-sidebar=true&pagination=true&font-family=Open%20Sans,sans-serif&font-size=36px&header-weight=600&max-width=80&dark-mode=on&hide-credits=true#/session-01 ":target=_blank")
 * [Session 2 · Writing in Markdown](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/demo-docsify-open-course-starter-kit-workshop/main/docs&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&close-sidebar=true&pagination=true&font-family=Open%20Sans,sans-serif&font-size=36px&header-weight=600&max-width=80&dark-mode=on&hide-credits=true#/session-02 ":target=_blank")
 * [Session 3 · Publishing and Sharing](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/demo-docsify-open-course-starter-kit-workshop/main/docs&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&close-sidebar=true&pagination=true&font-family=Open%20Sans,sans-serif&font-size=36px&header-weight=600&max-width=80&dark-mode=on&hide-credits=true#/session-03 ":target=_blank")
