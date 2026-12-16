@@ -5,7 +5,6 @@
 - [Keep Going](contact)
 - **Quick Links**
   - [![Notes Icon](https://api.iconify.design/fa6-solid/pencil.svg?height=16&color=%23808080)Shared Notes](https://docs.google.com/document/)
-  - [![Slides Icon](https://api.iconify.design/fa6-solid/desktop.svg?height=16&color=%23808080)Slides](https://docs.google.com/presentation/)
   - [![Feedback Icon](https://api.iconify.design/fa6-regular/comments.svg?height=16&color=%23808080)Workshop Feedback](https://forms.google.com/)
 - **Project Info**
   - [GitHub Repository](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-workshop/)

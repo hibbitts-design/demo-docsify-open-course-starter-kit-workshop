@@ -15,12 +15,14 @@
 
 - **Home** – the workshop's title, date, time and place, what people leave with, and what to bring
 - **Welcome** – how the workshop runs, breaks and where to get help
-- **Agenda** – each session with its slides, activities and times, plus the breaks
+- **Agenda** – each session with its times, activities and a link to present it, plus the breaks
 - **Sessions** – learning objectives, a short introduction and a hands-on activity
-- **Resources** and **Keep Going** – slides, tools, next steps and the facilitator's contact details
-- **Quick Links** in the sidebar – shared notes, slides and a feedback form
+- **Resources** and **Keep Going** – presenting links, tools, next steps and the facilitator's contact details
+- **Quick Links** in the sidebar – shared notes and a feedback form
 
 **Make it yours:** change the title in `docs/index.html`, the date and place in `docs/home.md`, the sessions in `docs/session-01.md` to `docs/session-03.md` and the Quick Links in `docs/_sidebar.md`. Adding a session? Copy a session page and add it to `docs/_sidebar.md` and `docs/agenda.md`.
+
+**Present a session:** each session page doubles as its slides. Its **Present this session** link opens it in a new tab with [Docsify-This](https://docsify-this.net), straight from this repository's `docs` folder – large type and dark mode, with the sidebar closed and the arrow keys moving between pages. After copying this template, change `hibbitts-design/demo-docsify-open-course-starter-kit-workshop` in those links to your own repository. The same link works for any Docsify Starter Kit site: point `basePath` at its `docs` folder and end with `#/` and the page name.
 
 Docsify sites draw their pages in the browser, with page addresses after a `#`, so search engines like Google, Bing, or DuckDuckGo index little more than the home page.
 
