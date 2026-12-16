@@ -1,35 +1,33 @@
-# Docsify Open Course Starter Kit
+# Docsify Open Course Starter Kit – Workshop
 
 [![Docsify](https://img.shields.io/npm/v/docsify?label=docsify)](https://docsify.js.org/)
-[![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hibbitts-design/docsify-open-course-starter-kit/blob/main/LICENSE)
+[![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-workshop/blob/main/LICENSE)
 
 <a href="https://discord.gg/zT8eS8ZG">
     <img src="https://img.shields.io/badge/chat-on%20discord-7289DA.svg" alt="Docsify Discord Chat" />
 </a>
 
-> This is a starter kit to quickly create a Markdown-based open course site with the site generator [Docsify](https://docsify.js.org) (v5 Preview). Global navigation elements can be hidden for seamlessly embedding pages (i.e., into an LMS). Includes an optional "Edit this Page" link.
+> A template for a workshop or session site, built on the [Docsify Open Course Starter Kit](https://github.com/hibbitts-design/docsify-open-course-starter-kit) and published free on GitHub Pages: a home page with the date, time and place, an agenda, a page for each session with its learning objectives and activity, plus resources and next steps. Its sample workshop, *Open Publishing in an Afternoon*, runs three sessions over an afternoon – replace it with your own.
 
-**Rather skip GitHub Pages?** The same kind of site works with [Docsify-This](https://docsify-this.net), straight from your Markdown files in any public repo – start from its [Course Site template](https://github.com/hibbitts-design/docsify-this-multiple-page-course-site). Choose this kit when you want your own web address and full control of styling; a site started with Docsify-This moves to it as it is.
+**What's in it:**
 
-**Want your own weeks and dates first?** The [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) lays out a new course with your own weeks, dates and Quick Links, shows it live as you go, and downloads it as this kit, with your pages in its `docs/` folder.
+- **Home** – the workshop's title, date, time and place, what people leave with, and what to bring
+- **Welcome** – how the workshop runs, breaks and where to get help
+- **Agenda** – each session with its slides, activities and times, plus the breaks
+- **Sessions** – learning objectives, a short introduction and a hands-on activity
+- **Resources** and **Keep Going** – slides, tools, next steps and the facilitator's contact details
+- **Quick Links** in the sidebar – shared notes, slides and a feedback form
+
+**Make it yours:** change the title in `docs/index.html`, the date and place in `docs/home.md`, the sessions in `docs/session-01.md` to `docs/session-03.md` and the Quick Links in `docs/_sidebar.md`. Adding a session? Copy a session page and add it to `docs/_sidebar.md` and `docs/agenda.md`.
 
 Docsify sites draw their pages in the browser, with page addresses after a `#`, so search engines like Google, Bing, or DuckDuckGo index little more than the home page.
 
-📸 Docsify Open Course Screenshots
+📸 Docsify Open Course Workshop Screenshots
 ---
-<a href="screenshots/screenshot.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-dark.webp"><img alt="Course home page with What's Happening This Week, reminders and Looking Ahead to Next Week, beside the course sidebar with LMS links" src="screenshots/screenshot.webp" width="49%"></picture></a> <a href="screenshots/screenshot-2.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-2-dark.webp"><img alt="Course Welcome page with a banner image and links to get started" src="screenshots/screenshot-2.webp" width="49%"></picture></a><br>
-<a href="screenshots/screenshot-3.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-3-dark.webp"><img alt="Schedule page listing each week's topic, readings and due dates" src="screenshots/screenshot-3.webp" width="49%"></picture></a> <a href="screenshots/screenshot-4.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-4-dark.webp"><img alt="Topics page with an A–Z index of the course's topics" src="screenshots/screenshot-4.webp" width="49%"></picture></a>
+<a href="screenshots/screenshot.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-dark.webp"><img alt="Workshop home page with the date, time and place, what people leave with and a Start the Workshop button, beside the sidebar with the sessions and Quick Links" src="screenshots/screenshot.webp" width="49%"></picture></a> <a href="screenshots/screenshot-2.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-2-dark.webp"><img alt="Welcome page with a banner image, how the workshop runs and a Start Session 1 button" src="screenshots/screenshot-2.webp" width="49%"></picture></a><br>
+<a href="screenshots/screenshot-3.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-3-dark.webp"><img alt="Agenda page listing each session with its slides, activities, times and breaks" src="screenshots/screenshot-3.webp" width="49%"></picture></a> <a href="screenshots/screenshot-4.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-4-dark.webp"><img alt="Session page with its learning objectives, a short introduction and a timed activity" src="screenshots/screenshot-4.webp" width="49%"></picture></a>
 
-_Docsify Open Course Starter Kit – the course home and Course Welcome (top), and the Schedule and Topics pages (bottom). Explore a demo at [hibbitts-design.github.io/demo-docsify-open-course-starter-kit/](https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit/#/)_
-
-🗂 Variations
----
-Each variation is built on this kit and is a template of its own – open its demo to see it, or start your own site from its template, as in the Quickstart below:
-
-- **Dark** – a dark theme · [Demo](https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit-dark/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-dark)
-- **Dark Mode Auto** – light or dark, following the reader's system setting · [Demo](https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit-dark-mode-auto/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-dark-mode-auto)
-- **SFU styling** – an institution's look, with its font and colours, to match its LMS · [Demo](https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit-sfu/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-sfu)
-- **SFU styling, dark** – the same look in a dark theme · [Demo](https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit-sfu-styling-dark/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-sfu-styling-dark)
+_Docsify Open Course Starter Kit – Workshop: the home page and Welcome (top), and the Agenda and a session page (bottom). Explore a demo at [hibbitts-design.github.io/demo-docsify-open-course-starter-kit-workshop/](https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit-workshop/#/)_
 
 🚀 GitHub Pages Quickstart
 ---
@@ -132,8 +130,6 @@ https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit/#/resourc
 Example Docsify page displaying only page content with a page Table of Contents included:  
 https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit/#/resources?embedded=true&toc=true  
 
-Showing the schedule inside your LMS? `docs/lms-schedule.md` is a copy of the Schedule with links to your LMS's modules instead of this site's pages, so students stay in the LMS. Replace its links with your own modules' addresses, then embed it like any other page:  
-https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit/#/lms-schedule?embedded=true  
 
 To optionally override the hiding of the navbar when displaying only page content, use the following:
 

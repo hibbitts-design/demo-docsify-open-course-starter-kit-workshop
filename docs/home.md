@@ -1,22 +1,29 @@
 <blockquote class="announcement announcement-card">
 
-# What’s Happening This Week
-## How to explore and communicate possible design solutions?
-### Important Reminders
-* [Journey Map](#) assignment <span class='badge'> Sun Jun 12th 11:59pm PDT</span>
-* [Course Reflection Log](#) assignment <span class='badge'> Wed Aug 3rd 11:59pm PDT</span>
+# Open Publishing in an Afternoon
+## A hands-on workshop for educators
+### Your Date · 1:00–3:30 pm · Your Location
 
-### Required Reading
-* [The Skeptic’s Guide To Low-Fidelity Prototyping](https://www.smashingmagazine.com/2014/10/the-skeptics-guide-to-low-fidelity-prototyping/)
+### You'll Leave With
+* A page of your own, written in Markdown and published at a link you can share
+* A Creative Commons licence chosen for your work
+* Next steps for growing that page into a guide or course
 
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ':class=button-rounded')
+[Start the Workshop](welcome ':class=button-rounded')
 
 </blockquote>
 
-# Looking Ahead to Next Week
-## How to plan, conduct, and summarize usability tests?
-### Week 5 Required Reading
-<a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="https://uxdesign.cc/7-tips-for-effective-guerilla-usability-testing-d2b03fffdc8e">7 Tips for Effective Guerilla-Usability Testing</a>
+# Before You Arrive
+* Create a free [GitHub](https://github.com) or [Codeberg](https://codeberg.org) account <span class='badge'> Needed for Session 2</span>
+* Bring a laptop – everything happens in your browser, with nothing to install
+* Think of one page you'd like to share with your learners this term
 
-### Week 5 Slides to be Discussed
-[Usability Testing](https://www.google.ca/slides/about/)
+# Today's Sessions
+### [Session 1 · Why Publish Openly?](session-01)
+1:00–1:40 pm – what open publishing gives you, and choosing a licence
+
+### [Session 2 · Writing in Markdown](session-02)
+1:45–2:35 pm – the Markdown you'll use most, then writing your first page
+
+### [Session 3 · Publishing and Sharing](session-03)
+2:45–3:30 pm – publishing your page at a link, then sharing or embedding it
