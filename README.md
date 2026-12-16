@@ -24,12 +24,12 @@
 
 Docsify sites draw their pages in the browser, with page addresses after a `#`, so search engines like Google, Bing, or DuckDuckGo index little more than the home page.
 
-📸 Docsify Open Course Workshop Screenshots
+📸 Docsify Open Course Screenshots
 ---
-<a href="screenshots/screenshot.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-dark.webp"><img alt="Workshop home page with the date, time and place, what people leave with and a Start the Workshop button, beside the sidebar with the sessions and Quick Links" src="screenshots/screenshot.webp" width="49%"></picture></a> <a href="screenshots/screenshot-2.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-2-dark.webp"><img alt="Welcome page with a banner image, how the workshop runs and a Start Session 1 button" src="screenshots/screenshot-2.webp" width="49%"></picture></a><br>
-<a href="screenshots/screenshot-3.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-3-dark.webp"><img alt="Agenda page listing each session with its slides, activities, times and breaks" src="screenshots/screenshot-3.webp" width="49%"></picture></a> <a href="screenshots/screenshot-4.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-4-dark.webp"><img alt="Session page with its learning objectives, a short introduction and a timed activity" src="screenshots/screenshot-4.webp" width="49%"></picture></a>
+<a href="screenshots/screenshot.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-dark.webp"><img alt="Course home page with What's Happening This Week, reminders and Looking Ahead to Next Week, beside the course sidebar with LMS links" src="screenshots/screenshot.webp" width="49%"></picture></a> <a href="screenshots/screenshot-2.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-2-dark.webp"><img alt="Course Welcome page with a banner image and links to get started" src="screenshots/screenshot-2.webp" width="49%"></picture></a><br>
+<a href="screenshots/screenshot-3.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-3-dark.webp"><img alt="Schedule page listing each week's topic, readings and due dates" src="screenshots/screenshot-3.webp" width="49%"></picture></a> <a href="screenshots/screenshot-4.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-4-dark.webp"><img alt="Topics page with an A–Z index of the course's topics" src="screenshots/screenshot-4.webp" width="49%"></picture></a>
 
-_Docsify Open Course Starter Kit – Workshop: the home page and Welcome (top), and the Agenda and a session page (bottom). Explore a demo at [hibbitts-design.github.io/demo-docsify-open-course-starter-kit-workshop/](https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit-workshop/#/)_
+_Docsify Open Course Starter Kit – the course home and Course Welcome (top), and the Schedule and Topics pages (bottom). Explore a demo at [hibbitts-design.github.io/demo-docsify-open-course-starter-kit/](https://hibbitts-design.github.io/demo-docsify-open-course-starter-kit/#/)_
 
 🚀 GitHub Pages Quickstart
 ---
