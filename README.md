@@ -11,6 +11,8 @@
 
 **Rather skip GitHub Pages?** The same workshop works with [Docsify-This](https://docsify-this.net), straight from your Markdown files in any public repo – start from its [Workshop Site template](https://github.com/hibbitts-design/docsify-this-workshop).
 
+**Want your own sessions first?** The [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) lays out a new workshop with your own sessions, times and Quick Links, shows it live as you go, and publishes it as this kit to a new GitHub or Codeberg repository right from your browser (or downloads it), with your pages in its `docs/` folder.
+
 **What's in it:**
 
 - **Home** – the workshop's title, date, time and place, what people leave with, and what to bring
