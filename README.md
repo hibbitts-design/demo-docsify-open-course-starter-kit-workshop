@@ -9,7 +9,7 @@
 
 > A template for a workshop or session site, built on the [Docsify Open Course Starter Kit](https://github.com/hibbitts-design/docsify-open-course-starter-kit) and published free on GitHub Pages: a home page with the date, time and place, an agenda, a page for each session with its learning objectives and activity, plus resources and next steps. Its sample workshop, *Open Publishing in an Afternoon*, runs three sessions over an afternoon – replace it with your own.
 
-**Rather skip GitHub Pages?** The same workshop works with [Docsify-This](https://docsify-this.net), straight from your Markdown files in any public repo – start from its [Workshop Site template](https://github.com/hibbitts-design/docsify-this-workshop).
+**Rather skip GitHub Pages?** The same workshop works with [Docsify-This](https://docsify-this.net), straight from your Markdown files in any public repo – start from its [Workshop Site template](https://github.com/hibbitts-design/docsify-this-workshop-site).
 
 **Want your own sessions first?** The [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) lays out a new workshop with your own sessions, times and Quick Links, shows it live as you go, and publishes it as this kit to a new GitHub or Codeberg repository right from your browser (or downloads it), with your pages in its `docs/` folder.
 
