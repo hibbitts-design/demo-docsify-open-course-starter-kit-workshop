@@ -268,8 +268,8 @@ function test() {
 **Continue Where You Left Off Link**  
 To show returning students a **Continue where you left off** link on a course's home page, to the last Sidebar page they read (kept only in their own browser), uncomment the Keep My Place line in `docs/index.html`. It goes right above the This Week box (`announcement`) – without one, below the page's heading.
 
-**Previous/Next Bar on Phones**  
-To keep Previous/Next in a bar at the bottom of the screen on phones, as in a guide, add `class="sticky-pagination"` to the `<html>` tag in `docs/index.html`.
+**Previous/Next Links**  
+Each session page ends with a button to the next step, so the Previous/Next links are off. To show them at the end of each page, and move between pages with the ← and → keys, uncomment the Pagination Plugin line in `docs/index.html`.
 
 🧰 Useful Markdown CSS Classes
 ---
