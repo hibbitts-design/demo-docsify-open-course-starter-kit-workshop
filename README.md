@@ -17,7 +17,7 @@
 
 - **Home** – the workshop's title, date, time and place, what people leave with, and what to bring
 - **Welcome** – how the workshop runs, breaks and where to get help
-- **Agenda** – each session with its times, activities and a link to present it, plus the breaks
+- **Agenda** – each session with its times and activities, plus the breaks
 - **Sessions** – learning objectives, a short introduction and a hands-on activity
 - **Resources** and **Keep Going** – presenting links, tools, next steps and the facilitator's contact details
 - **Quick Links** in the sidebar – shared notes and a feedback form

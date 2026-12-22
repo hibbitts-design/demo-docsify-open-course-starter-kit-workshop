@@ -9,4 +9,4 @@ In three short sessions, you'll choose an open licence, write a page in Markdown
 **Breaks:** 5 minutes after Session 1, 10 minutes after Session 2.  
 **Stuck?** Raise your hand, or ask in the [Shared Notes](https://docs.google.com/document/).
 
-[Start Session 1](session-01 ':class=button-rounded')
+[Start Session 1](session-01.md ':class=button-rounded')

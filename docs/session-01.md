@@ -44,4 +44,4 @@
 - Plain Markdown files make sharing, moving and reusing practical
 - CC BY allows the widest reuse; CC BY-SA keeps adaptations open
 
-[Next: Writing in Markdown](session-02 ':class=button-rounded')
+[Next: Writing in Markdown](session-02.md ':class=button-rounded')

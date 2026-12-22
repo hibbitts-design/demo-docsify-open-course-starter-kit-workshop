@@ -50,4 +50,4 @@ The address ends in `README.md` – open your `README.md` on GitHub or Codeberg 
 - The link stays the same when you edit and commit your page
 - Share the link anywhere, or embed it in your LMS
 
-[Next: Keep Going](contact ':class=button-rounded')
+[Next: Keep Going](contact.md ':class=button-rounded')
