@@ -268,7 +268,7 @@ function test() {
 ```
 
 **Continue Where You Left Off Link**  
-To show returning students a **Continue where you left off** link on a course's home page, to the last Sidebar page they read (kept only in their own browser), uncomment the Keep My Place line in `docs/index.html`. It goes right above the This Week box (`announcement`) – without one, below the page's heading.
+To show returning students a **Continue where you left off** link on a course's home page, to the last Sidebar page they read (kept only in their own browser), uncomment the Keep My Place line in `docs/index.html`. It goes right above the This Week box (`announcement`) – without one, below the page's heading. To show it on the **Modules** page instead, as a **Last viewed** link to the last module opened, also set `keepMyPlace` there to `{ label: 'Last viewed', page: 'modules', remember: 'module-' }`.
 
 **Previous/Next Links**  
 Each session page ends with a button to the next step, so the Previous/Next links are off. To show them at the end of each page, and move between pages with the ← and → keys, uncomment the Pagination Plugin line in `docs/index.html`.
