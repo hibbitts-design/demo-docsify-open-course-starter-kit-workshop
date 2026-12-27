@@ -1,7 +1,7 @@
 - [Welcome](welcome.md)
-- [Session 1 · Why Publish Openly?](session-01.md)
-- [Session 2 · Writing in Markdown](session-02.md)
-- [Session 3 · Publishing and Sharing](session-03.md)
+- [Why Publish Openly?](session-01.md)
+- [Writing in Markdown](session-02.md)
+- [Publishing and Sharing](session-03.md)
 - [Keep Going](contact.md)
 - **Quick Links**
   - [![Notes Icon](https://api.iconify.design/fa6-solid/pencil.svg?height=16&color=%23808080)Shared Notes](https://docs.google.com/document/)
